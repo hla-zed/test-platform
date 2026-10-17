@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>m4 Page</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='display.css'>
+    <script src='main.js'></script>
+</head>
+<body>
+    <div class="d0">
+        <img src="Images/baby1.jpg" class="i0">
+        <ul>
+            <a href="p3.html" target="_blank"><li class="l1">Home</li></a>
+            <a href="display.html" target="_blank"><li class="l2">Product</li></a>
+            <a href="about.html" target="_blank"><li class="l3">About us</li></a>
+        </ul>
+    </div>
+    <div class="d44">
+        <div class="d400">
+        <img src="Images/image11.jpg" class="i100"></div>
+        <div class="d144">
+        <div class="d044">
+        <img src="Images/image12.jpg" class="i110" onclick="changeimage('i110')">
+        
+       
+        </div>
+        <div class="d1444">
+        <img src="Images/image10.jpg" class="i120" onclick="changeimage('i120')">
+        </div>
+        <div class="d444">
+        <img src="Images/image122.jpg" class="i130" onclick="changeimage('i130')">
+        </div></div><br>
+        <div class="p04">
+            <p class="bd04">
+                The Best Quality of cotton and Fixed<br>
+                colors with beautiful and very cute for<br>
+                your Baby..Take advantage of our offers
+            </p>
+            <p class="bd4">Price:50$</p>
+            <button class="b44">Buy</button>
+        </div>
+        </div>
+    </div>
+    <div class="ddd">
+        <a href="p3.html" target="_blank"  class="a1">  <p class="p1">contact us:</p></a>
+         <a href="0999999999" target="_blank" class="a2"> <p class="p2">phone:+9--------</p></a>
+         <a href="p3.html" target="_blank" class="a3"> <p class="p3">email:---------</p></a>
+       </div>
+       <script>
+        function changeimage(test){
+            const miniImages=document.getElementsByClassName(test);
+            const bigImages=document.getElementsByClassName('i100');
+            let i=0;
+            for(const miniimage of miniImages){
+                const bigimage=bigImages[i];
+                miniimage.addEventListener("click",function(){
+                    bigimage.src=miniimage.src
+                })
+            }
+        }
+    </script>
+</body>
+</html>

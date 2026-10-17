@@ -1,0 +1,528 @@
+body{
+    background-image: linear-gradient(to right, pink 15%,aqua,pink,aqua);
+    margin: 0;
+}
+li::after{
+    content:"" ;
+    width: 0%;
+    height: 2px;
+    margin: auto;
+    display: block;
+    background: rgb(241, 80, 80);
+    transition: 0.7s;
+}
+li:hover::after{
+width: 100%;
+}
+.d0{
+    background-image: linear-gradient(to right ,rgb(243, 252, 115) 10%,rgb(253, 211, 121) ,rgb(248, 159, 159),rgb(205, 243, 143),paleturquoise);
+    height: 75px;
+    display: flex;
+    flex-direction: row;
+   
+}
+.dd{
+    position: relative;
+    display: flex;
+    align-items:center ;
+    justify-content: center;
+    flex-direction: row;
+    margin: 5px;
+    margin-top: 50px;
+    animation: run 3s 1;
+
+}
+@keyframes run{
+    0%{
+        left: 0px;
+    }
+    50%{
+        left: 100px;
+    }
+    100%{
+        left: 0px;
+    }
+}
+.i0{
+    border-radius: 50%;
+    width: 80px;
+    height: 72px;
+}
+
+a{
+    text-decoration: none;
+}
+ul{
+    display: flex;
+    align-content: space-between;
+    list-style: none;
+    
+    justify-content: center;
+    text-align: center;
+    color: rgb(61, 66, 80);
+    
+}
+
+.l1{
+    margin-left: 95px;
+    margin-top: 25px;
+}
+.l2{
+    margin-left: 380px;
+    margin-top: 25px;
+}
+.l3{
+    margin-left: 500px;
+    margin-top: 25px;
+    
+}
+.i1{
+    border-radius: 40%;
+    padding: 20px;
+    width: 160px;
+}
+.i2{
+    border-radius: 40%;
+    padding: 20px;
+    width: 160px;
+}
+.i3{
+    border-radius: 40%;
+    padding: 20px;
+    width: 160px;
+}
+.i4{
+    border-radius: 40%;
+    padding: 20px;
+    width: 160px;
+}
+.i5{
+    border-radius: 40%;
+    padding: 20px;
+    width: 160px;
+}
+p{
+    padding-left: 50px;
+    top: 100px;
+    text-decoration: none;
+}
+button{
+    margin-left: 70px;
+    margin-bottom: 5px;
+}
+.d1{
+    background-color: rgb(243, 252, 115);
+    border-radius: 20%;
+    margin: 10px;
+}
+.d2{
+    background-color:rgb(248, 190, 113);
+    border-radius: 20% ;
+    margin: 10px;
+}
+.d3{
+    background-color: rgb(241, 120, 138);
+    border-radius: 20% ;
+    margin: 10px;
+}
+.d4{
+    background-color:rgb(205, 243, 143);
+    border-radius: 20% ;
+    margin: 10px;
+}
+.d5{
+    background-color:paleturquoise ;
+    border-radius: 20% ;
+    margin: 10px;
+}
+#ddd{
+    background-image: linear-gradient(to right ,rgb(243, 252, 115) 10%,rgb(253, 211, 121) ,rgb(248, 159, 159),rgb(205, 243, 143),paleturquoise);
+    margin-bottom: 0px;
+    /*background-color: peachpuff;*/
+    height: 100px;
+}
+.p1{font-size: 18px;
+    padding-top: 8px;
+}
+.d11{
+    display: flex;
+    flex-direction: column;
+    border-radius: 20%;
+    margin: 20px;
+}
+.d100 {position: relative;
+    width: 400px;
+    height: 350px;
+    background-color: rgb(243, 252, 115);
+    margin-left: 450px;
+    border-radius: 30%;
+}
+.i100{position: relative;
+    width: 330px;
+    height: 330px;
+    border-radius: 30%;
+    margin-left: 36px;
+    margin-top: 10px;
+}
+.d00{
+    display: flex;
+    flex-direction: row;
+    /*padding-right: 50px;*/
+}
+.d011{
+    background-color: rgb(243, 252, 115);
+    margin-left: 100px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+
+}
+.d012{
+    background-color: rgb(243, 252, 115);
+    margin-left: 180px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+
+}
+.d013{
+    background-color: rgb(243, 252, 115);
+    margin-left: 200px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+
+}
+.i110{
+    width: 200px;
+    height: 200px;
+    border-radius: 30%;
+    margin-left: 30px;
+    margin-top: 15px;
+
+}
+.i120{
+    width: 200px;
+    height: 200px;
+    border-radius: 30%;
+    margin-left: 30px;
+    margin-top: 15px;
+}
+.i130{
+    width: 200px;
+    height: 200px;
+    border-radius: 30%;
+    margin-left: 32px;
+    margin-top: 15px;
+
+}
+.bd1{
+    position: relative;
+    margin-left: 400px;
+    font-size: 25px;
+    animation: anime 3s infinite;
+    animation-timing-function:linear;
+}
+p{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+}
+.bd01{
+    margin-left: 250px;
+    font-size: 25px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+button{
+    cursor: pointer;
+}
+.b11{
+    margin-left: 480px;
+    font-size: 20px;
+    
+}
+@keyframes anime{
+    0%{
+        top: 0px;
+        left: -100px;
+    }
+    75%{
+        top: 0px;
+        left: 100px;
+    }
+    100%{
+        top: 0px;
+        left: -100px;
+    }
+}
+.p{
+    border-radius: 10%;
+    width: 1000px;
+    background-color: rgb(243, 252, 115);
+    margin-left: 150px;
+}
+.d22{
+    display: flex;
+    flex-direction: column;
+    border-radius: 20%;
+    margin: 20px;
+}
+.d200{position: relative;
+    width: 400px;
+    height: 350px;
+    background-color: rgb(248, 190, 113);
+    margin-left: 450px;
+    border-radius: 30%;
+}
+.d122{
+    display: flex;
+    flex-direction: row;
+    /*padding-right: 50px;*/
+}
+.d022{
+    background-color:rgb(248, 190, 113);
+    margin-left: 100px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+
+}
+.d1222{
+    background-color:rgb(248, 190, 113);
+    margin-left: 180px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+}
+.d2222{
+    background-color: rgb(248, 190, 113);
+    margin-left: 200px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+}
+.bd02{
+    margin-left: 250px;
+    font-size: 25px; 
+    
+}
+.b22{
+    margin-left: 480px;
+    font-size: 20px;
+    
+}
+.bd2{
+    position: relative;
+    margin-left: 400px;
+    font-size: 25px;
+    animation: anime 3s infinite;
+    animation-timing-function:linear;
+}
+.p02{
+    border-radius: 10%;
+    width: 1000px;
+    background-color: rgb(245, 192, 124);
+    margin-left: 150px;
+}
+.d33{
+    display: flex;
+    flex-direction: column;
+    border-radius: 20%;
+    margin: 20px;
+}
+.d300{position: relative;
+    width: 400px;
+    height: 350px;
+    background-color: rgb(241, 120, 138);
+    margin-left: 450px;
+    border-radius: 30%;
+}
+.d133{
+    display: flex;
+    flex-direction: row;
+    /*padding-right: 50px;*/
+}
+.d033{
+    background-color:rgb(241, 120, 138);
+    margin-left: 100px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+
+}
+.d1333{
+    background-color:rgb(241, 120, 138);
+    margin-left: 180px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+}
+.d333{
+    background-color: rgb(241, 120, 138);
+    margin-left: 200px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+}
+.bd03{
+    margin-left: 250px;
+    font-size: 25px; 
+    
+}
+.b33{
+    margin-left: 480px;
+    font-size: 20px;
+    
+}
+.bd3{
+    position: relative;
+    margin-left: 400px;
+    font-size: 25px;
+    animation: anime 3s infinite;
+    animation-timing-function:linear;
+}
+.p03{
+    border-radius: 10%;
+    width: 1000px;
+    background-color: rgb(241, 120, 138);
+    margin-left: 150px;
+}
+.d44{
+    display: flex;
+    flex-direction: column;
+    border-radius: 20%;
+    margin: 20px;
+}
+.d400{position: relative;
+    width: 400px;
+    height: 350px;
+    background-color: rgb(205, 243, 143);
+    margin-left: 450px;
+    border-radius: 30%;
+}
+.d144{
+    display: flex;
+    flex-direction: row;
+    /*padding-right: 50px;*/
+}
+.d044{
+    background-color:rgb(205, 243, 143);
+    margin-left: 100px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+
+}
+.d1444{
+    background-color:rgb(205, 243, 143);
+    margin-left: 180px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+}
+.d444{
+    background-color: rgb(205, 243, 143);
+    margin-left: 200px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+}
+.bd04{
+    margin-left: 250px;
+    font-size: 25px; 
+    
+}
+.b44{
+    margin-left: 480px;
+    font-size: 20px;
+    
+}
+.bd4{
+    position: relative;
+    margin-left: 400px;
+    font-size: 25px;
+    animation: anime 3s infinite;
+    animation-timing-function:linear;
+}
+.p04{
+    border-radius: 10%;
+    width: 1000px;
+    background-color: rgb(205, 243, 143);
+    margin-left: 150px;
+}
+.d55{
+    display: flex;
+    flex-direction: column;
+    border-radius: 20%;
+    margin: 20px;
+}
+.d500{position: relative;
+    width: 400px;
+    height: 350px;
+    background-color: paleturquoise;
+    margin-left: 450px;
+    border-radius: 30%;
+}
+.d155{
+    display: flex;
+    flex-direction: row;
+    /*padding-right: 50px;*/
+}
+.d055{
+    background-color:paleturquoise;
+    margin-left: 100px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+
+}
+.d1555{
+    background-color:paleturquoise;
+    margin-left: 180px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+}
+.d555{
+    background-color: paleturquoise;
+    margin-left: 200px;
+    margin-top: 35px;
+    border-radius: 30%;
+    width: 260px;
+    height: 230px;
+}
+.bd05{
+    margin-left: 250px;
+    font-size: 25px; 
+    
+}
+.b55{
+    margin-left: 480px;
+    font-size: 20px;
+    
+}
+.bd5{
+    position: relative;
+    margin-left: 400px;
+    font-size: 25px;
+    animation: anime 3s infinite;
+    animation-timing-function:linear;
+}
+.p05{
+    border-radius: 10%;
+    width: 1000px;
+    background-color: paleturquoise;
+    margin-left: 150px;
+}

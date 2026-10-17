@@ -1,0 +1,510 @@
+body{ 
+    background-image: linear-gradient(to right, pink 15%,aqua,pink,aqua);
+    margin: 0;
+}
+li::after{
+    content:"" ;
+    width: 0%;
+    height: 2px;
+    margin: auto;
+    display: block;
+    background: red;
+    transition: 0.7s;
+}
+li:hover::after{
+width: 100%;
+}
+.d33{
+    margin-top: 18px;
+}
+.i1{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    position: absolute;
+    top: 9px;
+}
+ul{
+    display: flex;
+    position: absolute;
+    top: 30px;
+    left: 200px;
+    color: rgb(61, 66, 80);
+    list-style: none;
+}
+
+.l1{
+ margin-left: -14px;
+}
+.l2{
+    margin-left: 430px;
+}
+.l3{
+    margin-left: 500px;
+}
+
+.d3{
+    background-image: linear-gradient(to right ,rgb(243, 252, 115) 10%,rgb(253, 211, 121) ,rgb(248, 159, 159),rgb(205, 243, 143),paleturquoise);
+    position: relative;
+    left: 470px;
+    width: 500px;
+    height: 500px;
+    border-radius: 20%;
+    animation: d3run 2s 1;
+    transition: width 2s,height 2s,transform 2s;
+    
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+.p5{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        text-align: left;
+        background: rgba(red 0, green 0, blue 0, alpha 0.7);
+        padding: 5rem 2rem 2rem;
+        top: -200%;
+        left: -6rem;
+        right: 0;
+    }
+.d3:hover .p5{
+    top: 0%;
+}
+@keyframes d3run{
+    0%{ 
+        transform: rotate(-180deg);
+        left: 470px;
+    }
+    50%{ 
+        left: 470px;
+    }
+    100%{
+        left: 470px;
+    }
+}
+.d0{
+    background-color: rgb(195, 195, 247);
+    height: 75px;
+    background-image: linear-gradient(to right ,rgb(243, 252, 115) 10%,rgb(253, 211, 121) ,rgb(248, 159, 159),rgb(205, 243, 143),paleturquoise);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    text-align: center;
+    padding-top: 0%;
+   
+}
+.dj{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+#ddd{
+    background-image: linear-gradient(to right ,rgb(243, 252, 115) 10%,rgb(253, 211, 121) ,rgb(248, 159, 159),rgb(205, 243, 143),paleturquoise);
+    margin-bottom: 0px;
+    height: 100px;
+}
+button{
+    cursor: pointer;
+}
+.i0{
+    border-radius: 50%;
+    width: 80px;
+    height: 72px;
+    position: absolute;
+    margin-right: 1390px;
+}
+.ii0{
+        border-radius: 50%;
+        width: 80px;
+        height: 72px;
+        display: none;
+       /*position: absolute;
+        margin-left: 100px;*/
+    }
+    .ii00{
+        border-radius: 50%;
+        width: 80px;
+        height: 72px;
+        display: none;
+    
+       /*position: absolute;
+        margin-left: 100px;*/
+    }
+
+.i2{
+    position: absolute;
+    left:230px;
+    top: 50px;
+    height: 400px;
+    width: 250px;
+    border-radius:20% ;
+}
+pre{
+    position: relative;
+    top: 80px;
+    font-size: 20px;
+    color: rgb(61, 66, 80);
+    right: 50px;
+
+}
+button{
+    position: absolute;
+    left: 100px;
+    top: 450px;
+    color: rgb(61, 66, 80);
+    
+}
+hr{
+    
+    border: 100px;
+}
+.d4{
+    background-color: rgb(195, 195, 247);
+    height: 150px;
+}
+.p1{
+    font-size: 18px;
+    color: rgb(61, 66, 80) ;
+    position: relative;
+    left: 10px;
+    text-decoration: none;
+
+}
+.p2{
+    font-size: 18px;
+    color: rgb(61, 66, 80);
+    position: relative;
+    left: 10px;
+
+}
+.p3{
+    font-size: 18px;
+    color: rgb(61, 66, 80);
+    position: relative;
+    left: 10px;
+    text-decoration: none;
+}
+.a1{
+    
+    text-decoration: none;
+}
+.a2{
+    text-decoration: none;
+}
+.a3{
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+}
+.di1{
+    background-color: rgb(205, 240, 153);
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    border-radius: 30%;
+    top: 120px;
+    left: 10px;
+}
+.r1{
+    width: 100px;
+    height: 200px;
+    position: absolute;
+    left: 175px;
+    top: 50px;
+    border-radius: 20%;
+}
+.prr1{
+    font-size: 20px;
+    position: relative;
+    right: 70px;
+    top: 60px;
+}
+.pr1{
+    font-size: 20px;
+    position: relative;
+    top: 100px;
+    left: 50px;
+}
+.b1{
+    position: 'relative';
+    top: 265px;
+    left: 200px;
+}
+.di2{
+    background-color: rgb(202, 247, 247);
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    border-radius: 30%;
+    top: 120px;
+    left: 500px;
+}
+.r2{
+    width: 100px;
+    height: 200px;
+    position: absolute;
+    left: 175px;
+    top: 50px;
+    border-radius: 20%;
+}
+.prr2{
+    font-size: 20px;
+    position: absolute;
+    right: 140px;
+    top: 60px;
+}
+.pr2{
+    font-size: 20px;
+    position: absolute;
+    top: 215px;
+    left: 50px;
+}
+.b2{
+    position: 'relative';
+    top: 265px;
+    left: 200px;
+}
+.di3{
+    background-color: rgb(248, 255, 181);
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    border-radius: 30%;
+    left: 1020px;
+    top: 120px;
+}
+.r3{
+    width: 100px;
+    height: 200px;
+    position: absolute;
+    left: 175px;
+    top: 50px;
+    border-radius: 20%;
+}
+.prr3{
+    font-size: 20px;
+    position: relative;
+    right: 105px;
+    top: 70px;
+}
+.pr3{
+    font-size: 20px;
+    position: relative;
+    top: 100px;
+    left: 50px;
+}
+.b3{
+    position: 'relative';
+    top: 265px;
+    left: 200px;
+}
+.di4{
+    background-color: rgb(154, 154, 247);
+    width: 300px;
+    height: 300px;
+    position: relative;
+    border-radius: 30%;
+    left: 250px;
+    top: 300px;
+
+}
+.r4{
+    width: 100px;
+    height: 200px;
+    position: absolute;
+    left: 175px;
+    top: 50px;
+    border-radius: 20%;
+}
+.prr4{
+    font-size: 20px;
+    position: relative;
+    right: 105px;
+    top: 70px;
+}
+.pr4{
+    font-size: 20px;
+    position: relative;
+    top: 115px;
+    left: 50px;
+}
+.b4{
+    position: 'relative';
+    top: 265px;
+    left: 200px;
+}
+.di5{
+    background-color: rgb(236, 160, 141);
+    width: 300px;
+    height: 300px;
+    position: relative;
+    border-radius: 30%;
+    left: 770px;
+    bottom: 25px;
+}
+.r5{
+    width: 100px;
+    height: 200px;
+    position: absolute;
+    left: 175px;
+    top: 50px;
+    border-radius: 20%;
+}
+.prr5{
+    font-size: 20px;
+    position: relative;
+    right: 105px;
+    top: 70px;
+}
+.pr5{
+    font-size: 20px;
+    position: relative;
+    top: 115px;
+    left: 50px;
+}
+.b5{
+    position: 'relative';
+    top: 265px;
+    left: 200px;
+}
+.m1{
+    position: relative;
+    background-color: bisque;
+    width: 300px;
+    height: 300px;
+    border-radius: 20%;
+    left: 100px;
+    top: 50px;
+}
+.m001{
+    border-radius: 20%;
+    position: absolute;
+    top: 50px;
+    left: 140px;
+    width: 140px;
+    height: 190px;
+}
+.m01{
+    position: relative;
+    right: 110px;
+    top: 80px;
+}
+.m11{
+    position: relative;
+    left: 10px;
+    font-size: 20px;
+    top: 50px;
+}
+.m21{
+    position: relative;
+    left: 180px;
+    top: 50px;
+}
+.m2{
+    position: relative;
+    background-color: pink;
+    width: 300px;
+    height: 300px;
+    border-radius: 20%;
+    left: 900px;
+    bottom: 250px;;
+}
+.m002{
+    border-radius: 20%;
+    position: absolute;
+    top: 50px;
+    left: 140px;
+    width: 140px;
+    height: 190px;
+}
+.m02{
+    position: relative;
+    right: 110px;
+    top: 80px;
+}
+.m12{
+    position: relative;
+    left: 10px;
+    font-size: 20px;
+    top: 50px;
+}
+.m22{
+    position: relative;
+    left: 180px;
+    top: 50px;
+}
+@media(max-width:700px){
+    .dj{
+        width: 100%;
+        height: 100vh; 
+        display: block;
+        position: fixed;
+        background-image: linear-gradient(to right ,rgb(243, 252, 115) 10%,rgb(253, 211, 121) ,rgb(248, 159, 159),rgb(205, 243, 143),paleturquoise);
+        top: 0px;
+        right: -700px;
+        z-index: 5;
+        text-align: left;
+        transition: 1.5s;
+    }
+    ul{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        margin-left: 3px;
+    }
+     ul li{
+         display: block;
+    }
+    .l1{
+        font-size: 20px;
+        margin-left: 210px;
+    }
+    .l2{
+        font-size: 20px;
+        margin-left: 210px;
+        margin-top: 80px;
+    }
+    .l3{
+        font-size: 20px;
+        margin-left: 210px;
+        margin-top: 80px;
+    }
+    .ii0{
+        display: block;
+        margin: 10px;
+        position: relative;
+        top: 10px;
+        bottom: 20px;
+        left: 20px;
+    }
+    .ii00{
+        display: block;
+        margin: 10px;
+        position: relative;
+        bottom: 8px;
+        right: 215px;
+    }
+    .d3{
+        width: 500px;
+        height: 500px;
+        left: 10px;
+        animation: d3run 2s 1;
+    }
+    .d3:hover .p5{
+        top: 0%;
+    }
+    @keyframes d3run{
+        0%{ 
+            transform: rotate(-180deg);
+            left: 10px;
+        }
+        50%{ 
+            left: 20px;
+        }
+        100%{
+            left: 10px;
+        }
+    }
+}
